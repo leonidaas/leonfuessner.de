@@ -29,11 +29,10 @@ cv:
   location: Brisbane, Australia
 
   summary: >-
-    Software engineer with 7+ years shipping code across mobile, VR/AR and
-    automated driving systems — from refactoring Android apps with 100K+ users,
-    to prototyping BMW's Vision Pro experiences, to building digital twins for
-    self-driving vehicles. Now researching how to make remote vehicle
-    supervision safe and effective.
+    Researcher and software engineer at QUT in Brisbane. I work on deep
+    learning, computer vision, 3D reconstruction, and simulation — building
+    perception pipelines, digital twins, and remote-operation systems for
+    automated vehicles. Previously built mobile and 3D/VR software in Munich.
 
   publications:
     - when: "2025"
@@ -135,7 +134,7 @@ cv:
 
   skills:
     - label: Primary
-      items: C++ (systems, performance), Python (deep learning, simulation), ROS 2, Autoware, AWSIM
+      items: C++ (systems, performance), Python (PyTorch, computer vision, object detection, 3D reconstruction, simulation), ROS 2, Autoware, AWSIM
     - label: Simulation & robotics
       items: Unity3D, Unreal Engine, digital twin pipelines, real-time systems
     - label: Learning
