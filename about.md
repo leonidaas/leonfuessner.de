@@ -8,8 +8,10 @@ description: About Leon Fuessner.
 
 <!-- This page is ordinary Markdown. Edit below; no HTML required. -->
 
-I'm Leon, a researcher and software engineer at [Queensland University of Technology](https://www.qut.edu.au/) in Brisbane.
+I'm Leon, a research engineer in Brisbane, originally from Germany.
 
-My work sits at the intersection of deep learning, computer vision, 3D reconstruction, and simulation — building perception pipelines, object detection models, and digital twins to make remote supervision of automated vehicles safer and more reliable. Before moving to Brisbane, I built mobile and 3D/VR software in Munich.
+At [QUT](https://www.qut.edu.au/), I work on deep learning, computer vision, 3D reconstruction, and simulation for automated vehicles — mostly around digital twins and remote operation. Before moving to Australia, I studied computer science and worked as a software engineer in Munich.
 
-This site is where I collect writing and keep my [CV](/cv/). You can also find my code on [GitHub](https://github.com/leonidaas) or reach me on [LinkedIn](https://www.linkedin.com/in/leon-fuessner-bab212170).
+- Work history and publications are on my [CV](/cv/)
+- Code on [GitHub](https://github.com/leonidaas)
+- Reach me on [LinkedIn](https://www.linkedin.com/in/leon-fuessner-bab212170)

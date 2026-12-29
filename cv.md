@@ -29,7 +29,7 @@ cv:
   location: Brisbane, Australia
 
   summary: >-
-    Researcher and software engineer at QUT in Brisbane. I work on deep
+    Research engineer at QUT in Brisbane. I work on deep
     learning, computer vision, 3D reconstruction, and simulation — building
     perception pipelines, digital twins, and remote-operation systems for
     automated vehicles. Previously built mobile and 3D/VR software in Munich.
